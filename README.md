@@ -13,4 +13,16 @@
 |  |
 | ------- |
 | [1615-maximal-network-rank](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1615-maximal-network-rank) |
+## Array
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
+## Hash Table
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
