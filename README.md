@@ -16,6 +16,7 @@
 ## Array
 |  |
 | ------- |
+| [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
 | [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
 |  |
@@ -25,4 +26,16 @@
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
+## Matrix
+|  |
+| ------- |
+| [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
 <!---LeetCode Topics End-->
