@@ -17,6 +17,7 @@
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
+| [0994-rotting-oranges](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
 | [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
@@ -36,10 +37,12 @@
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
+| [0994-rotting-oranges](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
 ## Matrix
 |  |
 | ------- |
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
+| [0994-rotting-oranges](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
 <!---LeetCode Topics End-->
