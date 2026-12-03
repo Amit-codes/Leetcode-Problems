@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0343-integer-break](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0343-integer-break) |
 | [3360-stone-removal-game](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3360-stone-removal-game) |
 ## Simulation
 |  |
@@ -31,6 +32,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0343-integer-break](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0343-integer-break) |
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
 ## Breadth-First Search
