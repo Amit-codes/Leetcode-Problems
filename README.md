@@ -17,6 +17,7 @@
 ## Array
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0079-word-search) |
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
@@ -44,7 +45,20 @@
 ## Matrix
 |  |
 | ------- |
+| [0079-word-search](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0079-word-search) |
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
+## String
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0079-word-search) |
+## Backtracking
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0079-word-search) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
