@@ -21,6 +21,7 @@
 | [0079-word-search](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0079-word-search) |
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0994-rotting-oranges) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
 | [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 ## Hash Table
@@ -43,6 +44,7 @@
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
 | [0797-all-paths-from-source-to-target](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [0994-rotting-oranges](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0994-rotting-oranges) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
 ## Matrix
 |  |
@@ -50,6 +52,7 @@
 | [0079-word-search](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0079-word-search) |
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0994-rotting-oranges) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
 ## String
 |  |
