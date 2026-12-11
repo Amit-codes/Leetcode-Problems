@@ -19,6 +19,7 @@
 ## Array
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0079-word-search](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0079-word-search) |
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0994-rotting-oranges) |
@@ -75,4 +76,8 @@
 |  |
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
+## Two Pointers
+|  |
+| ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 <!---LeetCode Topics End-->
