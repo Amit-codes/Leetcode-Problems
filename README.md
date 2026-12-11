@@ -9,6 +9,7 @@
 ## Simulation
 |  |
 | ------- |
+| [2295-replace-elements-in-an-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3360-stone-removal-game) |
 ## Graph Theory
 |  |
@@ -24,10 +25,12 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
 | [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 ## Design
 |  |
 | ------- |
