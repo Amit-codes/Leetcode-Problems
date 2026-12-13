@@ -62,6 +62,7 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0079-word-search) |
+| [1844-replace-all-digits-with-characters](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1844-replace-all-digits-with-characters) |
 ## Backtracking
 |  |
 | ------- |
