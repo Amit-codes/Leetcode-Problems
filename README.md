@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0343-integer-break](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0343-integer-break) |
+| [0650-2-keys-keyboard](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0650-2-keys-keyboard) |
 | [3360-stone-removal-game](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3360-stone-removal-game) |
 ## Simulation
 |  |
@@ -41,6 +42,7 @@
 | ------- |
 | [0343-integer-break](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0343-integer-break) |
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
+| [0650-2-keys-keyboard](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0650-2-keys-keyboard) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
 ## Breadth-First Search
 |  |
