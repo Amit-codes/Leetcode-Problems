@@ -27,6 +27,7 @@
 | [1091-shortest-path-in-binary-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
 | [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
+| [1992-find-all-groups-of-farmland](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2295-replace-elements-in-an-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 ## Hash Table
 |  |
@@ -52,6 +53,7 @@
 | [0994-rotting-oranges](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
+| [1992-find-all-groups-of-farmland](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Matrix
 |  |
 | ------- |
@@ -60,6 +62,7 @@
 | [0994-rotting-oranges](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
+| [1992-find-all-groups-of-farmland](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 ## String
 |  |
 | ------- |
@@ -75,6 +78,7 @@
 | ------- |
 | [0079-word-search](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0079-word-search) |
 | [0797-all-paths-from-source-to-target](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
+| [1992-find-all-groups-of-farmland](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
