@@ -29,6 +29,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1992-find-all-groups-of-farmland](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
 | [2295-replace-elements-in-an-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
 | ------- |
@@ -45,6 +46,7 @@
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
 | [0650-2-keys-keyboard](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0650-2-keys-keyboard) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Breadth-First Search
 |  |
 | ------- |
