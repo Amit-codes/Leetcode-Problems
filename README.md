@@ -25,6 +25,7 @@
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
 | [0994-rotting-oranges](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
+| [1124-longest-well-performing-interval](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1124-longest-well-performing-interval) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
 | [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -34,6 +35,7 @@
 ## Hash Table
 |  |
 | ------- |
+| [1124-longest-well-performing-interval](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1124-longest-well-performing-interval) |
 | [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [2295-replace-elements-in-an-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 ## Design
@@ -92,4 +94,16 @@
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+## Stack
+|  |
+| ------- |
+| [1124-longest-well-performing-interval](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1124-longest-well-performing-interval) |
+## Monotonic Stack
+|  |
+| ------- |
+| [1124-longest-well-performing-interval](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1124-longest-well-performing-interval) |
+## Prefix Sum
+|  |
+| ------- |
+| [1124-longest-well-performing-interval](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1124-longest-well-performing-interval) |
 <!---LeetCode Topics End-->
