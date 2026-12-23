@@ -25,6 +25,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [0994-rotting-oranges](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1091-shortest-path-in-binary-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1124-longest-well-performing-interval](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1124-longest-well-performing-interval) |
@@ -52,6 +53,7 @@
 | [0343-integer-break](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0343-integer-break) |
 | [0542-01-matrix](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0542-01-matrix) |
 | [0650-2-keys-keyboard](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0650-2-keys-keyboard) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 | [1162-as-far-from-land-as-possible](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1162-as-far-from-land-as-possible) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Breadth-First Search
@@ -114,4 +116,5 @@
 |  |
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
 <!---LeetCode Topics End-->
