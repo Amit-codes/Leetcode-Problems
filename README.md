@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0343-integer-break) |
 | [0650-2-keys-keyboard](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0650-2-keys-keyboard) |
 | [3360-stone-removal-game](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3360-stone-removal-game) |
@@ -119,4 +120,8 @@
 | ------- |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
