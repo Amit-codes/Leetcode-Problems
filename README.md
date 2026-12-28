@@ -8,11 +8,13 @@
 | [0343-integer-break](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0343-integer-break) |
 | [0650-2-keys-keyboard](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0650-2-keys-keyboard) |
 | [3360-stone-removal-game](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Graph Theory
 |  |
 | ------- |
@@ -83,6 +85,7 @@
 | [0079-word-search](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0079-word-search) |
 | [1844-replace-all-digits-with-characters](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3894-traffic-signal-color](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
 | ------- |
