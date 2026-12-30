@@ -37,6 +37,7 @@
 | [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
@@ -44,6 +45,7 @@
 | ------- |
 | [1124-longest-well-performing-interval](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1124-longest-well-performing-interval) |
 | [1357-apply-discount-every-n-orders](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1357-apply-discount-every-n-orders) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2295-replace-elements-in-an-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/2295-replace-elements-in-an-array) |
 ## Design
 |  |
@@ -85,6 +87,7 @@
 | [0079-word-search](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0079-word-search) |
 | [1844-replace-all-digits-with-characters](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3894-traffic-signal-color](https://github.com/Amit-codes/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Backtracking
 |  |
@@ -127,4 +130,8 @@
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0319-bulb-switcher) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/Amit-codes/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
