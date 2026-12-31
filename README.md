@@ -20,6 +20,7 @@
 | ------- |
 | [0797-all-paths-from-source-to-target](https://github.com/Amit-codes/Leetcode-Problems/tree/master/0797-all-paths-from-source-to-target) |
 | [1615-maximal-network-rank](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1615-maximal-network-rank) |
+| [1791-find-center-of-star-graph](https://github.com/Amit-codes/Leetcode-Problems/tree/master/1791-find-center-of-star-graph) |
 ## Array
 |  |
 | ------- |
